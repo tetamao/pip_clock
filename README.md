@@ -1,17 +1,22 @@
-# pip_clock
+# 📱 Flutter 悬浮时钟 (Pip Clock)
 
-A new Flutter project.
+这是一个使用 Flutter 开发的毫秒级桌面/移动时钟。
 
-## Getting Started
+## ✨ 当前进度
 
-This project is a starting point for a Flutter application.
+- [x] **Windows 端**：完美运行，支持窗口缩放居中。
+- [x] **UI 设计**：黑绿配色，电子管风格字体。
+- [ ] **iOS 画中画**：代码逻辑已预留（见 `main.dart` 注释），待 Mac 环境实测。
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ 运行指南 (Windows)
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+1. 确保已安装 Flutter 环境。
+2. 执行 `flutter run -d windows`。
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🍎 iOS 移植笔记
+
+拿到 Mac 后需执行：
+
+1. 取消 `pubspec.yaml` 中 `simple_pip_mode` 的注释。
+2. 在 `main.dart` 中恢复 `PipWidget` 相关的导入和逻辑。
+3. 在 Xcode 中开启 `Background Modes`。
